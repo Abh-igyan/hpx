@@ -46,7 +46,7 @@ namespace hpx::execution::experimental {
         /// Construct an \a auto_chunk_size executor parameters object
         ///
         /// \note Default constructed \a auto_chunk_size executor parameter
-        ///       types will use 80 microseconds as the minimal time for which
+        ///       types will use 200 microseconds as the minimal time for which
         ///       any of the scheduled chunks should run.
         ///
         constexpr explicit auto_chunk_size(
